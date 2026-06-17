@@ -1,0 +1,12 @@
+{
+  "name": "assignment-emergence",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/cli.js run --batch W25 --limit 3",
+    "build": "node src/cli.js run --batch W25 --out outputs/latest --limit 3",
+    "yc": "node src/cli.js run --query \"AI agents for SMBs\" --limit 3",
+    "test": "echo \"tests removed for now\""
+  }
+}

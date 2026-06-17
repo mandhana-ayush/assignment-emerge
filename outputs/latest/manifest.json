@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-06-17T19:57:06.972Z",
+  "thesis": "AI-native B2B tools with a real workflow wedge",
+  "input": {
+    "query": "AI automation tools for SMB operations",
+    "batch": "W25",
+    "urls": [],
+    "seedFile": "",
+    "limit": 3
+  },
+  "outputDir": "outputs/latest",
+  "count": 3,
+  "items": [
+    {
+      "name": "Asteroid",
+      "slug": "asteroid",
+      "score": 25,
+      "call": "Pass",
+      "website": "https://asteroid.ai",
+      "source": "https://www.ycombinator.com/companies/asteroid"
+    },
+    {
+      "name": "Cenote",
+      "slug": "cenote",
+      "score": 30,
+      "call": "Watch",
+      "website": "https://www.joincenote.com/",
+      "source": "https://www.ycombinator.com/companies/cenote"
+    },
+    {
+      "name": "CopyCat",
+      "slug": "copycat",
+      "score": 25,
+      "call": "Watch",
+      "website": "https://runcopycat.com",
+      "source": "https://www.ycombinator.com/companies/copycat"
+    }
+  ]
+}

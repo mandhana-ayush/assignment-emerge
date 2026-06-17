@@ -1,0 +1,3 @@
+Pass           25  Asteroid
+Watch          30  Cenote
+Watch          25  CopyCat
